@@ -1,3 +1,5 @@
+import _Concurrency
+
 public actor Broadcast<Result: Sendable> {
     var continuations: [UnsafeContinuation<Result, Never>]
 
